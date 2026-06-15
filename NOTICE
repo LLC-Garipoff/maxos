@@ -1,0 +1,9 @@
+maxOS
+Copyright 2026 ООО «Гарипофф» (LLC Garipoff)
+
+This product includes software developed at ООО «Гарипофф».
+
+maxOS is an open-source coding agent that runs entirely on local,
+on-device language models. It delegates model inference to a local
+OpenAI-compatible runtime (such as Ollama or llama.cpp) and never sends
+code, prompts, or files off the machine it runs on.
