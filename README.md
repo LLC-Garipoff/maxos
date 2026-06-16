@@ -8,7 +8,7 @@ file ever leaves your computer. Model inference is delegated to a local,
 OpenAI-compatible runtime (such as [Ollama](https://ollama.com) or `llama.cpp`);
 maxOS itself is the agent loop, the tools, and the CLI around it.
 
-It is built and maintained by **ООО «Гарипофф» (LLC Garipoff)** as the open core of
+It is built and maintained by **LLC Garipoff** as the open core of
 the [maxOS](https://maxos.space) project.
 
 > Status: early (`0.1`). The agent loop, the tools and the local-model transport work
